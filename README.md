@@ -31,7 +31,7 @@ This project presents an interactive Power BI dashboard for analyzing Amazon sal
 
 ## 📊 Dataset
 
-The analysis is based on an Amazon sales dataset in Excel format.
+The dataset used for this project is not available. The repository contains the completed Power BI dashboard and dashboard screenshots.
 
 ---
 
